@@ -25,7 +25,7 @@ SECRET_KEY = 'django-insecure-gnlh74l(($_x2oang#oeq1rz7il-7+ra^6&mm-r-4s+b##+$&q
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = ["localhost", "127.0.0.1"]
+ALLOWED_HOSTS = ["localhost", "127.0.0.1", "muhammad-rafi42-mentalhealthtracker.pbp.cs.ui.ac.id"]
 
 
 # Application definition
